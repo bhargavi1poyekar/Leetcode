@@ -810,6 +810,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2553-total-cost-to-hire-k-workers](https://github.com/bhargavi1poyekar/Leetcode/tree/master/2553-total-cost-to-hire-k-workers) |
 | [2684-determine-the-winner-of-a-bowling-game](https://github.com/bhargavi1poyekar/Leetcode/tree/master/2684-determine-the-winner-of-a-bowling-game) |
 | [3332-minimum-operations-to-exceed-threshold-value-ii](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3332-minimum-operations-to-exceed-threshold-value-ii) |
+| [3360-stone-removal-game](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3360-stone-removal-game) |
 | [3434-find-the-number-of-distinct-colors-among-the-balls](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3434-find-the-number-of-distinct-colors-among-the-balls) |
 | [3447-clear-digits](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3447-clear-digits) |
 ## Database
@@ -1579,6 +1580,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3172-divisible-and-non-divisible-sums-difference](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3172-divisible-and-non-divisible-sums-difference) |
 | [3227-find-missing-and-repeated-values](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3227-find-missing-and-repeated-values) |
 | [3243-count-the-number-of-powerful-integers](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3243-count-the-number-of-powerful-integers) |
+| [3360-stone-removal-game](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3360-stone-removal-game) |
 | [3548-find-the-count-of-good-integers](https://github.com/bhargavi1poyekar/Leetcode/tree/master/3548-find-the-count-of-good-integers) |
 ## Monotonic Stack
 |  |
